@@ -14,7 +14,18 @@ stdenv.mkDerivation (finalAttrs: {
   pname = "stowaway";
   version = "1.0.0";
 
-  src = ./..;
+  src = lib.fileset.toSource {
+    root = ./..;
+    fileset = lib.fileset.unions [
+      ../CMakeLists.txt
+      ../shell.qml
+      ../plugin
+      ../launcher
+      ../src
+      ../qml
+      ../assets
+    ];
+  };
 
   nativeBuildInputs = [
     cmake
