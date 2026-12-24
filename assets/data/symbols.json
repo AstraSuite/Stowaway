@@ -444,6 +444,12 @@
     "keys": "btc bitcoin crypto satoshi blockchain"
   },
   {
+    "c": "Ӿ",
+    "name": "Nano Sign",
+    "cat": "Currency",
+    "keys": "xno nano crypto feeless"
+  },
+  {
     "c": "¢",
     "name": "Cent Sign",
     "cat": "Currency",
